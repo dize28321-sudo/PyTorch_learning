@@ -1,0 +1,10 @@
+# Jupyter 自动生成的检查点缓存
+.ipynb_checkpoints/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+venv/
